@@ -25,6 +25,6 @@ jobs:
         uses: hacs/action@main
         with:
           category: integration
-          # Brands: no home-assistant/brands entry yet. Topics: set them in the
-          # repository settings, then drop "topics" here.
-          ignore: brands topics
+          # Brand icons ship in custom_components/kerb/brand/. Topics: set
+          # them in the repository settings, then drop this line.
+          ignore: topics
